@@ -12,10 +12,10 @@ export default function TamagotchiPage() {
       <BlurFade delay={0.1}>
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">
-            Take care of my code pet!
+            Pick a pixel friend!
           </h1>
           <p className="text-muted-foreground text-sm max-w-lg mx-auto">
-            Stats decay over time, even when you log off! Feel free to stop by and check in on how they&apos;re doing.
+            Choose a friend and a shell colour, then keep them fed, happy and rested. They slow right down while you&apos;re away, so they&apos;ll be waiting when you come back.
           </p>
         </div>
       </BlurFade>
